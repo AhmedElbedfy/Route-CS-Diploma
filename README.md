@@ -1,49 +1,44 @@
-# Route Academy Computer Science Diploma: Coursework Solutions and Projects
+<h1 align="center">💻 Route Computer Science Diploma: C++</h1>
 
-Welcome to my repository showcasing my coursework solutions and projects from the Route Academy Computer Science Diploma program!
+<p align="center">
+  My C++ lectures, assignments and exam solutions from the <strong>Route Academy Computer Science diploma</strong>.
+</p>
 
-## Overview
+---
 
-This repository is designed to highlight my progress and achievements in the following core computer science areas:
+## 📋 Contents
 
-C++
-Java
-Object-Oriented Programming (OOP)
-Data Structures
-Algorithms
-Design Patterns
-SQL
+| Folder | What's inside | Files |
+|---|---|:-:|
+| [`lectures/`](RouteCPPCourse/lectures) | Code written along with lectures 3 to 9 | 6 |
+| [`assignments/`](RouteCPPCourse/assignments) | Solutions to assignments 1 to 9 | 9 |
+| [`exams solutions/`](RouteCPPCourse/exams%20solutions) | Exam solutions | 2 |
+| [`Extra/`](RouteCPPCourse/Extra) | Extra practice | 1 |
+| [`RouteCPPCourse/`](RouteCPPCourse/RouteCPPCourse) | Main project file | 1 |
 
-## Contents
+## 🧠 Topics covered
 
-Assignment Solutions: Well-structured and commented code solutions for various programming assignments.
-Project Work: Code and documentation for hands-on projects demonstrating practical application of skills.
-Course Notes: Comprehensive notes covering key concepts and takeaways from the program.
-Work Pdfs: Presentations, reports, and other relevant materials showcasing my learning experience.
+- C++ fundamentals: variables, strings, control flow, loops
+- Functions and arrays
+- Object-oriented programming: classes, constructors, getters and setters, inheritance
+- Dynamic memory with `new`
 
-## Navigation
+## 🛠️ Tools
 
-The repository is organized as follows:
+- **C++**
+- **Visual Studio** (solution file: `RouteCPPCourse/RouteCPPCourse.sln`)
 
-assignments/: Contains folders for each course, with subfolders for individual assignments.
-projects/: Contains folders for each project, including code, documentation, and any relevant assets.
-notes/: Contains course notes in various formats (Markdown, PDF, etc.).
-work_pdfs/: Contains PDFs of presentations, reports, and other work.
+## 💻 Build and run
 
-## Recruiters:
+Open `RouteCPPCourse/RouteCPPCourse.sln` in Visual Studio, or compile any single file with g++:
 
-I'm excited to share my work and demonstrate my passion for computer science! Please feel free to explore my solutions and projects to gain a deeper understanding of my skills and potential contributions to your team. I'm eager to learn, collaborate, and make an impact in the field.
+```bash
+git clone https://github.com/AhmedElbedfy/Route-CS-Diploma.git
+cd Route-CS-Diploma/RouteCPPCourse/assignments
+g++ -std=c++17 "Ahmed Khaled-CS C20 Friday 4PM-Maddi-1st assignments.cpp" -o assignment1
+./assignment1
+```
 
-## Contact
+## 📬 Contact
 
-I welcome any feedback or opportunities for discussion. Please connect with me via:
-
-[Email Me](mailto://akelbedfy@gmail.com) - [LinkedIn](https://www.linkedin.com/in/ahmedelbedfy/)
-
-## License
-
-This repository is licensed under the MIT License. See the LICENSE file for details.
-
-## My Next Step
-
-I'm committed to continuous learning and growth in my computer science journey. Thank you for visiting my repository!
+[Email Me](mailto://akelbedfy@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahmedelbedfy/)
