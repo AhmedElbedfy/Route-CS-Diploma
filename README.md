@@ -14,6 +14,7 @@
 | [`assignments/`](RouteCPPCourse/assignments) | Solutions to assignments 1 to 9 | 9 |
 | [`exams solutions/`](RouteCPPCourse/exams%20solutions) | Exam solutions | 2 |
 | [`Extra/`](RouteCPPCourse/Extra) | Extra practice | 1 |
+| [`projects/banking-system/`](RouteCPPCourse/projects/banking-system) | Bank system project: person, client, employee and admin classes (Visual Studio solution) | 14 |
 | [`RouteCPPCourse/`](RouteCPPCourse/RouteCPPCourse) | Main project file | 1 |
 
 ## 🧠 Topics covered
