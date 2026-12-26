@@ -42,4 +42,4 @@ g++ -std=c++17 "Ahmed Khaled-CS C20 Friday 4PM-Maddi-1st assignments.cpp" -o ass
 
 ## 📬 Contact
 
-[Email Me](mailto://akelbedfy@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahmedelbedfy/)
+[Email Me](mailto:akelbedfy@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahmedelbedfy/)
